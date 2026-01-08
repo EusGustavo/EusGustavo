@@ -54,16 +54,20 @@
 
 #### Top Repositories
 
-
 <div align="center">
-<a href="https://github.com/EusGustavo/graph">
-  <img src="https://github-readme-stats-git-masterorg-github-readme-stats-team.vercel.app/api/pin/?username=EusGustavo&repo=graph&theme=buefy" />
-</a>
+  <a href="https://github.com/EusGustavo/graph">
+    <img 
+      src="https://github-readme-stats-git-masterorg-github-readme-stats-team.vercel.app/api/pin/?username=EusGustavo&repo=graph&theme=buefy" 
+      alt="Graph Repository"
+    />
+  </a>
 
-<a href="https://github.com/EusGustavo/BarbersBuddies_Onlineshop_maker">
-  <img src="https://github-readme-stats-git-masterorg-github-readme-stats-team.vercel.app/api/pin/?username=EusGustavo&repo=BarbersBuddies_Onlineshop_maker&theme=buefy" />
-</a>
-
+  <a href="https://github.com/EusGustavo/BarbersBuddies_Onlineshop_maker">
+    <img 
+      src="https://github-readme-stats-git-masterorg-github-readme-stats-team.vercel.app/api/pin/?username=EusGustavo&repo=BarbersBuddies_Onlineshop_maker&theme=buefy" 
+      alt="BarbersBuddies Online Shop Repository"
+    />
+  </a>
 </div>
 
 ---
